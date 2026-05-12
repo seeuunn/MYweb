@@ -110,16 +110,113 @@
 
 <section class="playlist-section">
 
-  <div class="circle-wrap">
-    <div class="circle"></div>
-    <div class="circle"></div>
-    <div class="circle"></div>
-    <div class="circle">you</div>
+  <div class="circle-wrap" id="orbitWrap">
+  <!-- 원 3개 -->
+  <div class="circle"></div>
+  <div class="circle"></div>
+  <div class="circle"></div>
+  <div class="circle you">you</div>
+
+  <!-- SVG 연결선 -->
+  <svg class="connector-svg" id="connectorSvg"></svg>
+
+  <!-- 드래그 가능한 칩들 -->
+  <div class="circle_sub" data-label="Deep Sea" data-angle="320" data-orbit="0">
+    <div class="C_Display"></div>
+    <p>Deep Sea</p>
+    <span class="interest-badge">★★★</span>
   </div>
 
-  <div class="circle_sub"></div>
+  <div class="circle_sub" data-label="Orbit" data-angle="60" data-orbit="1">
+    <div class="C_Display"></div>
+    <p>Orbit</p>
+    <span class="interest-badge">★★★</span>
+  </div>
+
+  <div class="circle_sub" data-label="Rain Signal" data-angle="180" data-orbit="2">
+    <div class="C_Display"></div>
+    <p>Rain Signal</p>
+    <span class="interest-badge">★★★</span>
+  </div>
+
+  <div class="circle_sub" data-label="Neon Calm" data-angle="100" data-orbit="0">
+    <div class="C_Display"></div>
+    <p>Neon Calm</p>
+    <span class="interest-badge">★★★</span>
+  </div>
+
+  <div class="circle_sub" data-label="Blue Drift" data-angle="240" data-orbit="1">
+    <div class="C_Display"></div>
+    <p>Blue Drift</p>
+    <span class="interest-badge">★★★</span>
+  </div>
+</div>
+
+<div class="info-panel" id="infoPanel">
+  드래그해서 관심 있는 음악을 <span>you</span> 에 가까이 당겨봐요
+</div>
+
+<!-- 3. PLAYLIST GALAXY -->
+<div class="section-divider">
+  <span class="section-label">03 - PLAYLIST GALAXY</span>
+  <span class="filter-label">Filter by Viscosity</span>
+</div>
+<div class="divider-line"></div>
+
+<section class="playlist-section">
+  <div class="playlist-grid">
+
+    <div class="playlist-card">
+      <div class="card-img">
+        <img src="ex.png" alt="img" style="width: 368px;">
+      </div>
+      <div class="card-overlay"></div>
+      <span class="card-tag">TITLE - TITLE</span>
+      <div class="card-info">
+        <div class="card-title">TITLE</div>
+        <div class="card-sub">01 - Playlist TT</div>
+      </div>
+    </div>
+
+    <div class="playlist-card">
+      <div class="card-overlay">
+        <img src="" alt="img">
+      </div>
+      <span class="card-tag">TITLE - TITLE</span>
+      <div class="card-info">
+        <div class="card-title">TITLE</div>
+        <div class="card-sub">02 - Playlist TT</div>
+      </div>
+    </div>
+
+    <div class="playlist-card">
+      <div class="card-overlay">
+        <img src="" alt="img">
+      </div>
+      <span class="card-tag">TITLE - TITLE</span>
+      <div class="card-info">
+        <div class="card-title">TITLE</div>
+        <div class="card-sub">03 - Playlist TT</div>
+      </div>
+    </div>
+
+    <div class="playlist-card">
+      <div class="card-overlay">
+        <img src="" alt="img">
+      </div>
+      <span class="card-tag">TITLE - TITLE</span>
+      <div class="card-info">
+        <div class="card-title">TITLE</div>
+        <div class="card-sub">04 - Playlist TT</div>
+      </div>
+    </div>
+
+  </div>
 </section>
 
+<div class="divider-line"></div>
+
+<!-- 하단 바 -->
 <div class="Bottom_menu">
   <div class="B_P"><p>LISTEN</p></div>
   <div class="B_P"><p>EXPLORE</p></div>
@@ -130,5 +227,6 @@
   </div>
 </div>
 
+<script src="Packt.js"></script>
 </body>
 </html>
